@@ -2,7 +2,7 @@
 
 I’m a **data analytics graduate student** with hands-on experience in **predictive modeling, data analysis, and decision support**. My background combines applied analytics coursework with real-world experience working with **academic and healthcare-related data**.
 
-I enjoy transforming raw data into actionable insights using **SQL, Python, Excel, and Tableau**, and I’m especially interested in analytics that support **high-impact decision-making** in healthcare, education, and business contexts.
+I enjoy transforming raw data into actionable insights using **SQL, Python, Excel, and Tableau**, and I’m especially interested in analytics that support **high-impact decision-making** in sports and business contexts.
 
 ---
 
